@@ -15,10 +15,10 @@
 
 | | |
 |---|---|
-| **Version** | **1.5.0** (14 November 2026) |
-| **Download** | [McMitoLive_Setup_1.5.0.exe](https://github.com/McManus-C/McMito-Live-releases/releases/latest), from the *Assets* list on the release page |
+| **Version** | **1.5.1** (14 December 2026) |
+| **Download** | [McMitoLive_Setup_1.5.1.exe](https://github.com/McManus-C/McMito-Live-releases/releases/latest), from the *Assets* list on the release page |
 | **DOI** | [10.5281/zenodo.23762699](https://doi.org/10.5281/zenodo.23762699) (all versions) |
-| **Analysis engine** | [MCMITO](https://github.com/McManus-C/McMito-releases) 1.5.0, built in |
+| **Analysis engine** | [MCMITO](https://github.com/McManus-C/McMito-releases) 1.5.1, built in |
 | **Website** | [www.mcmito.com](https://www.mcmito.com) |
 | **Contact / licence keys** | cmcman@essex.ac.uk |
 
@@ -40,7 +40,7 @@ The whole application runs locally on your computer. Your data never leave it.
 | **Force** | Tindeq Progressor force gauge: MVC trials, isometric holds with a target band, per-repetition force metrics, and a participant view for a second screen showing the current stage with its timer, the next stage with its duration, and a live force bar. |
 | **Physiological calibration** | Captures the SmO₂ nadir and reperfusion peak of the ischaemic calibration live, so targets and tiles can be shown as a % of the physiological range. |
 | **Sessions and exports** | `.mcmito` sessions with markers, protocol, force trace and protocol events; autosave and resume after an interruption; CSV, JSON and MATLAB exports. |
-| **Analysis** | MCMITO 1.5.0 is built in: blood flow correction, calibration, per-occlusion slopes over constant, scheduled or recorded occlusion lengths, recovery-curve fitting, exercise and force dose, Excel and PDF reports. Each recording carries its occlusion timing into the analysis. |
+| **Analysis** | MCMITO 1.5.1 is built in: blood flow correction, calibration, per-occlusion slopes over constant, scheduled or recorded occlusion lengths, recovery-curve fitting, exercise and force dose, Excel and PDF reports. Each recording carries its occlusion timing into the analysis. |
 
 ---
 
@@ -102,7 +102,7 @@ Use *Help → Check for updates…*. The app only installs releases published he
 
 McMito Live records the data; the analysis is MCMITO. Please cite MCMITO and the method, giving the version you used in the brackets (the DOI covers every version):
 
-> McManus, C. (2026). *MCMITO: Near-infrared spectroscopy analysis of skeletal-muscle mitochondrial oxidative capacity* (Version 1.4.3) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21976705
+> McManus, C. (2026). *MCMITO: Near-infrared spectroscopy analysis of skeletal-muscle mitochondrial oxidative capacity* (Version 1.5.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21976705
 
 > Ryan TE, Erickson ML, Brizendine JT, Young HJ, McCully KK. Noninvasive evaluation of skeletal muscle mitochondrial capacity with near-infrared spectroscopy: correcting for blood volume changes. *Journal of Applied Physiology*. 2012;113(2):175–183. https://doi.org/10.1152/japplphysiol.00319.2012
 
@@ -112,7 +112,7 @@ If you use blood flow correction Method 4 (the default for McMito Live data) or 
 
 If you describe the acquisition and cuff control, also cite McMito Live:
 
-> McManus, C. (2026). *McMito Live: real-time muscle NIRS acquisition, protocol control and cuff automation for the repeated-occlusion test of mitochondrial oxidative capacity* (Version 1.4.3) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23762699
+> McManus, C. (2026). *McMito Live: real-time muscle NIRS acquisition, protocol control and cuff automation for the repeated-occlusion test of mitochondrial oxidative capacity* (Version 1.5.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.23762699
 
 ---
 
@@ -123,6 +123,10 @@ McMito Live is **proprietary, licensed software** provided under an End-User Lic
 McMito Live is intended for **research and educational use only and is not a medical device**. It is not for the diagnosis, prevention, monitoring, prediction, prognosis, treatment or alleviation of disease, and it has not been assessed by the MHRA or any other regulatory authority.
 
 ## Changelog
+
+### 1.5.1 — 14 December 2026
+
+Builds in MCMITO 1.5.1. In the Analyse tab, Artinis OxySoft exports that give the channel names as column headers instead of a legend now import; previously they stopped with "file structure not recognised". Files with a legend import exactly as before, and results are unchanged (algorithm version 2). Acquisition, protocol control and cuff control are unchanged. See the [release notes](https://github.com/McManus-C/McMito-Live-releases/releases/tag/v1.5.1).
 
 ### 1.5.0 — 14 November 2026
 
